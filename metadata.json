@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time AI Intelligence Engine",
+  "description": "Collects public news feeds, detects real-world events, extracts entities, analyzes impacts, and generates evidence-backed intelligence reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
